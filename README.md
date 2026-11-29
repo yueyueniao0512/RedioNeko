@@ -2,6 +2,8 @@
 # RedioNeko
 Just a radio.
 
+ShowVideo:https://www.bilibili.com/video/BV1zp1szYEL4/?
+
 
 
 # RedioNeko · 本地 LLM 热搜播报 + 桌面字幕（v7 模块化结构）
