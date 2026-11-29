@@ -92,7 +92,7 @@ RedioNeko/
 
 ## 2. 准备（Windows）
 
-1. Python 3.8+，使用项目内虚拟环境 `.venv`（保持原样，不用重建）。
+1. Python 3.14+，使用项目内虚拟环境 `.venv`（保持原样，不用重建）。
 2. 依赖：
    - `pip install PySide6`（**默认圆形字幕挂件需要**；没装则字幕自动降级为无字幕，播报正常）
    - `pip install pystray pillow`（系统托盘，可选；无则托盘不启用但播报正常）
