@@ -4,7 +4,7 @@ Just a radio.
 
 ShowVideo:https://www.bilibili.com/video/BV1zp1szYEL4/?
 
-解压压缩包，创建python虚拟环境装好依赖，运行build_exe.cmd，下载解压cpu版的llama.ccp，运行RedioNeko。exe，配置tts与llm模型路径，开始体验。
+解压压缩包，创建python虚拟环境装好依赖，运行build_exe.cmd，下载解压cpu版的llama.cpp，运行RedioNeko。exe，配置tts与llm模型路径，开始体验。
 
 # RedioNeko · 本地 LLM 热搜播报 + 桌面字幕（v7 模块化结构）
 
