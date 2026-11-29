@@ -1,6 +1,9 @@
 [Uploading README.md…]()
 # RedioNeko
 Just a radio.
+
+
+
 # RedioNeko · 本地 LLM 热搜播报 + 桌面字幕（v7 模块化结构）
 
 在 **Windows 本机 CPU** 上用 llama.cpp 跑 GGUF 量化模型，把「时段问候 → 热搜去重 → 联网检索详情 → LLM 两段式文稿 → TTS 播报 → 桌面字幕 → 系统托盘常驻」串成一条链路。
