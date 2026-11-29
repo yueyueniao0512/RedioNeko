@@ -46,7 +46,7 @@ ShowVideo:https://www.bilibili.com/video/BV1zp1szYEL4/?
 ## 1. 目录结构
 
 ```
-Work261109/1109002/
+RedioNeko/
 ├─ run.cmd                          # ★ 一键启动：cd src → python cyber_radio.py --loop
 ├─ start_cyber_radio.cmd            # 常驻模式显式脚本（等价 run.cmd 默认行为）
 ├─ README.md                        # 本文档（使用说明）
